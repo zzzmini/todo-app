@@ -1,4 +1,4 @@
-package com.example.demo.controller;
+package com.example.todo.controller;
 
 import org.springframework.boot.SpringBootVersion;
 import org.springframework.web.bind.annotation.GetMapping;
